@@ -3,7 +3,7 @@
 ### Dust
 ![Compound dust](http://codenetworks.ovh/tt/dust.png)
 
-You need 6 dusts to make tool.
+You need 6 dusts to make the tool.
 Total materials: 8-12x diamond, 4-6x string, 4-6x sugar, 3x slime ball OR 2x magma cream OR one of both.
 ### Ingot
 ![Compound ingot](http://codenetworks.ovh/tt/ingot.png)
@@ -13,10 +13,10 @@ Smelt dusts in furnace. You get one ingot from dust.
 ### Template Multitool
 ![Template multitool](http://codenetworks.ovh/tt/tool.png)
 
-Tool is made 6 ingots, 2 redstone dusts and paper.
-Right click tool to open Gui. Click buttons where you want break blocks (center button is block that you break).
-After that close gui and start breaking blocks.
-Tool includes pickaxe, axe and shovel.
+Template tool is made 6 ingots, 2 redstone dusts and paper.
+Right click tool to open the GUI. Click buttons where you want break blocks (center button is block that you break).
+After that close GUI and start breaking blocks.
+Template tool includes pickaxe, axe and shovel.
 
 ### Block
 ![Block](http://codenetworks.ovh/tt/block.png)
